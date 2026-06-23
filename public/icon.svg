@@ -1,26 +1,16 @@
 <svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    @media (prefers-color-scheme: light) {
-      .background { fill: black; }
-      .foreground { fill: white; }
-    }
-    @media (prefers-color-scheme: dark) {
-      .background { fill: white; }
-      .foreground { fill: black; }
-    }
-  </style>
-  <g clip-path="url(#clip0_7960_43945)">
-    <rect class="background" width="180" height="180" rx="37" />
-    <g style="transform: scale(95%); transform-origin: center">
-      <path class="foreground"
-        d="M101.141 53H136.632C151.023 53 162.689 64.6662 162.689 79.0573V112.904H148.112V79.0573C148.112 78.7105 148.098 78.3662 148.072 78.0251L112.581 112.898C112.701 112.902 112.821 112.904 112.941 112.904H148.112V126.672H112.941C98.5504 126.672 86.5638 114.891 86.5638 100.5V66.7434H101.141V100.5C101.141 101.15 101.191 101.792 101.289 102.422L137.56 66.7816C137.255 66.7563 136.945 66.7434 136.632 66.7434H101.141V53Z" />
-      <path class="foreground"
-        d="M65.2926 124.136L14 66.7372H34.6355L64.7495 100.436V66.7372H80.1365V118.47C80.1365 126.278 70.4953 129.958 65.2926 124.136Z" />
-    </g>
-  </g>
-  <defs>
-    <clipPath id="clip0_7960_43945">
-      <rect width="180" height="180" fill="white" />
-    </clipPath>
-  </defs>
+  <rect width="180" height="180" rx="40" fill="#0EA5E9"/>
+  <path d="M0 90H180V180H0V90Z" fill="#F8FAFC"/>
+  <circle cx="90" cy="90" r="28" fill="#FACC15"/>
+  <path d="M90 50L95 68H85L90 50Z" fill="#FACC15"/>
+  <path d="M90 130L85 112H95L90 130Z" fill="#FACC15"/>
+  <path d="M50 90L68 85V95L50 90Z" fill="#FACC15"/>
+  <path d="M130 90L112 95V85L130 90Z" fill="#FACC15"/>
+  <path d="M61.716 61.716L77.98 70.91L70.91 77.98L61.716 61.716Z" fill="#FACC15"/>
+  <path d="M118.284 118.284L102.02 109.09L109.09 102.02L118.284 118.284Z" fill="#FACC15"/>
+  <path d="M118.284 61.716L109.09 77.98L102.02 70.91L118.284 61.716Z" fill="#FACC15"/>
+  <path d="M61.716 118.284L70.91 102.02L77.98 109.09L61.716 118.284Z" fill="#FACC15"/>
+  <circle cx="90" cy="90" r="18" fill="#FDE68A"/>
+  <path d="M44 122V64H70.5C82.2 64 89.6 70.1 89.6 79.6C89.6 85.8 86.1 90.5 80.6 92.5C87.4 94.3 91.6 99.6 91.6 106.7C91.6 116.2 84 122 71.3 122H44ZM57.5 87.5H68.4C73.2 87.5 76.1 84.9 76.1 80.8C76.1 76.8 73.1 74.3 68.3 74.3H57.5V87.5ZM57.5 111.6H70C75.1 111.6 78.2 108.9 78.2 104.4C78.2 99.9 75 97.1 69.8 97.1H57.5V111.6Z" fill="#0F172A"/>
+  <path d="M91.9 122L113.5 64H129.2L151 122H136.4L132.1 109.2H110.2L105.9 122H91.9ZM113.7 98.7H128.7L121.2 76.5L113.7 98.7Z" fill="#0F172A"/>
 </svg>
